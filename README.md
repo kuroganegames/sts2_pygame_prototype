@@ -1,5 +1,8 @@
 # STS2 Pygame Prototype
 
+> \[!WARNING]
+> Directed by GPT-5.6 Pro, developed by codex and prayed by me.
+
 Pygameで作った、Slay the Spire 2風のシングルプレイ・ローグライクデッキビルダー初期実装です。
 
 公式素材や公式カード名は含めていません。カード、敵、キャラクター、レリック、ポーション、エンシェント、カード修飾、Run Modifier、Difficulty、Unlock、Achievement、Timeline、イベント、マップ生成ルールをYAMLで管理するためのプロトタイプです。
